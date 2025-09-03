@@ -1,0 +1,79 @@
+[
+{
+  "directory": "/mnt/hgfs/Communication/build",
+  "command": "/usr/bin/clang++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -Iqtgui_autogen/include -I../include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++  -g   -fPIC -std=gnu++17 -o CMakeFiles/qtgui.dir/qtgui_autogen/mocs_compilation.cpp.o -c /mnt/hgfs/Communication/build/qtgui_autogen/mocs_compilation.cpp",
+  "file": "/mnt/hgfs/Communication/build/qtgui_autogen/mocs_compilation.cpp"
+},
+
+{
+  "directory": "/mnt/hgfs/Communication/build",
+  "command": "/usr/bin/clang++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -Iqtgui_autogen/include -I../include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++  -g   -fPIC -std=gnu++17 -o CMakeFiles/qtgui.dir/src/AddZeroToString.cpp.o -c /mnt/hgfs/Communication/src/AddZeroToString.cpp",
+  "file": "/mnt/hgfs/Communication/src/AddZeroToString.cpp"
+},
+
+{
+  "directory": "/mnt/hgfs/Communication/build",
+  "command": "/usr/bin/clang++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -Iqtgui_autogen/include -I../include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++  -g   -fPIC -std=gnu++17 -o CMakeFiles/qtgui.dir/src/GetWidgetID.cpp.o -c /mnt/hgfs/Communication/src/GetWidgetID.cpp",
+  "file": "/mnt/hgfs/Communication/src/GetWidgetID.cpp"
+},
+
+{
+  "directory": "/mnt/hgfs/Communication/build",
+  "command": "/usr/bin/clang++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -Iqtgui_autogen/include -I../include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++  -g   -fPIC -std=gnu++17 -o CMakeFiles/qtgui.dir/src/ResolveCDSMessage.cpp.o -c /mnt/hgfs/Communication/src/ResolveCDSMessage.cpp",
+  "file": "/mnt/hgfs/Communication/src/ResolveCDSMessage.cpp"
+},
+
+{
+  "directory": "/mnt/hgfs/Communication/build",
+  "command": "/usr/bin/clang++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -Iqtgui_autogen/include -I../include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++  -g   -fPIC -std=gnu++17 -o CMakeFiles/qtgui.dir/src/SendSocket.cpp.o -c /mnt/hgfs/Communication/src/SendSocket.cpp",
+  "file": "/mnt/hgfs/Communication/src/SendSocket.cpp"
+},
+
+{
+  "directory": "/mnt/hgfs/Communication/build",
+  "command": "/usr/bin/clang++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -Iqtgui_autogen/include -I../include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++  -g   -fPIC -std=gnu++17 -o CMakeFiles/qtgui.dir/src/UnusedPadToString.cpp.o -c /mnt/hgfs/Communication/src/UnusedPadToString.cpp",
+  "file": "/mnt/hgfs/Communication/src/UnusedPadToString.cpp"
+},
+
+{
+  "directory": "/mnt/hgfs/Communication/build",
+  "command": "/usr/bin/clang++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -Iqtgui_autogen/include -I../include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++  -g   -fPIC -std=gnu++17 -o CMakeFiles/qtgui.dir/src/caculateBlockSize.cpp.o -c /mnt/hgfs/Communication/src/caculateBlockSize.cpp",
+  "file": "/mnt/hgfs/Communication/src/caculateBlockSize.cpp"
+},
+
+{
+  "directory": "/mnt/hgfs/Communication/build",
+  "command": "/usr/bin/clang++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -Iqtgui_autogen/include -I../include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++  -g   -fPIC -std=gnu++17 -o CMakeFiles/qtgui.dir/src/caculateCommandSize.cpp.o -c /mnt/hgfs/Communication/src/caculateCommandSize.cpp",
+  "file": "/mnt/hgfs/Communication/src/caculateCommandSize.cpp"
+},
+
+{
+  "directory": "/mnt/hgfs/Communication/build",
+  "command": "/usr/bin/clang++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -Iqtgui_autogen/include -I../include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++  -g   -fPIC -std=gnu++17 -o CMakeFiles/qtgui.dir/src/createFinalMessage.cpp.o -c /mnt/hgfs/Communication/src/createFinalMessage.cpp",
+  "file": "/mnt/hgfs/Communication/src/createFinalMessage.cpp"
+},
+
+{
+  "directory": "/mnt/hgfs/Communication/build",
+  "command": "/usr/bin/clang++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -Iqtgui_autogen/include -I../include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++  -g   -fPIC -std=gnu++17 -o CMakeFiles/qtgui.dir/src/main.cpp.o -c /mnt/hgfs/Communication/src/main.cpp",
+  "file": "/mnt/hgfs/Communication/src/main.cpp"
+},
+
+{
+  "directory": "/mnt/hgfs/Communication/build",
+  "command": "/usr/bin/clang++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -Iqtgui_autogen/include -I../include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++  -g   -fPIC -std=gnu++17 -o CMakeFiles/qtgui.dir/src/qtgui.cpp.o -c /mnt/hgfs/Communication/src/qtgui.cpp",
+  "file": "/mnt/hgfs/Communication/src/qtgui.cpp"
+},
+
+{
+  "directory": "/mnt/hgfs/Communication/build",
+  "command": "/usr/bin/clang++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -Iqtgui_autogen/include -I../include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++  -g   -fPIC -std=gnu++17 -o CMakeFiles/qtgui.dir/src/websocket.cpp.o -c /mnt/hgfs/Communication/src/websocket.cpp",
+  "file": "/mnt/hgfs/Communication/src/websocket.cpp"
+},
+
+{
+  "directory": "/mnt/hgfs/Communication/build",
+  "command": "/usr/bin/clang++  -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -Iqtgui_autogen/include -I../include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++  -g   -fPIC -std=gnu++17 -o CMakeFiles/qtgui.dir/qtgui_autogen/F4FAE6NH3Q/qrc_qtgui.cpp.o -c /mnt/hgfs/Communication/build/qtgui_autogen/F4FAE6NH3Q/qrc_qtgui.cpp",
+  "file": "/mnt/hgfs/Communication/build/qtgui_autogen/F4FAE6NH3Q/qrc_qtgui.cpp"
+}
+]

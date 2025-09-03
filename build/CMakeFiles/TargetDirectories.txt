@@ -1,0 +1,4 @@
+/mnt/hgfs/Communication/build/CMakeFiles/edit_cache.dir
+/mnt/hgfs/Communication/build/CMakeFiles/rebuild_cache.dir
+/mnt/hgfs/Communication/build/CMakeFiles/qtgui.dir
+/mnt/hgfs/Communication/build/CMakeFiles/qtgui_autogen.dir

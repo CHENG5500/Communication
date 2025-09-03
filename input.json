@@ -1,0 +1,135 @@
+[ 
+  
+  {
+    "layerId": 0,
+    "commdType": "A661_CMD_SET_PARAMETER",
+    "ID": "A661_VISIBLE",
+    "widgetId": 58,
+    "curValue": "0"
+  },
+
+  {
+  "layerId": 0,
+  "commdType": "A661_CMD_SET_PARAMETER",
+  "ID": "A661_VISIBLE",
+  "widgetId": 58,
+  "curValue": "1"
+},
+  
+  {
+    "layerId": 0,
+    "commdType": "A661_CMD_SET_PARAMETER",
+    "ID": "A661_RADIUS",
+    "widgetId": 8,
+    "curValue": "10"
+  },
+
+
+{
+   "layerId": 0,
+    "commdType": "A661_CMD_SET_PARAMETER",
+    "ID": "A661_POS_XY",
+    "widgetId": 7,
+    "curValue": "199 513"
+  },
+  { 
+    "layerId": 0,
+    "commdType": "A661_CMD_SET_PARAMETER",
+    "ID": "A661_STRING",
+    "widgetId": 6,
+    "curValue": "OPEN"
+  },
+   {
+    "layerId": 0,
+    "commdType": "A661_CMD_UA_REQUEST",
+    "ID": "A661_REQ_LAYER_INACTIVE",
+    "widgetId": 8,
+    "curValue": "2"
+  },
+  {
+    "layerId": 0,
+    "commdType": "A661_CMD_UA_REQUEST",
+    "ID": "A661_REQ_LAYER_VISIBLE",
+    "widgetId": 7,
+    "curValue": "140"
+  },
+
+  {
+    "layerId": 0,
+    "commdType": "A661_CMD_UA_REQUEST",
+    "ID": "A661_REQ_LAYER_ACTIVE",
+    "widgetId": 5,
+    "curValue": "2"
+  },
+{
+    "layerId": 0,
+    "commdType": "A661_CMD_UA_REQUEST",
+    "ID": "A661_REQ_CURSOR_ON_WIDGET",
+    "widgetId": 6,
+    "curValue": "OEMDF"
+  },  
+
+{
+  "layerId": 0,
+  "commdType": "A661_CMD_SET_PARAMETER",
+  "ID": "A661_STRING_ARRAY",
+  "widgetId": 58,
+  "curValue": "1 Hello 2 World 3 Hello 4 China"
+}, 
+{
+  "layerId": 0,
+  "commdType": "A661_CMD_SET_PARAMETER",
+  "ID": "A661_ENABLE_ARRAY",
+  "widgetId": 58,
+  "curValue": "1 33 2 44 3 55 4 66"
+}, 
+{
+  "layerId": 0,
+  "commdType": "A661_CMD_SET_PARAMETER",
+  "ID": "A661_PICTURE_ENTRY_ARRAY",
+  "widgetId": 58,
+  "curValue": "1 33 2 44 3 55 4 66"
+},
+{
+  "layerId": 0,
+  "commdType": "A661_CMD_SET_PARAMETER",
+  "ID": "A661_PICTURE_ARRAY",
+  "widgetId": 58,
+  "curValue": "1 33 2 44 3 55 4 66"
+},
+{
+  "layerId": 0,
+  "commdType": "A661_CMD_SET_PARAMETER",
+  "ID": "A661_ENTRY_ARRAY",
+  "widgetId": 58,
+  "curValue": "1 1 abc 2 0 def 3 1 ghi"
+}, 
+{
+  "layerId": 0,
+  "commdType": "A661_CMD_SET_PARAMETER",
+  "ID": "A661_ENTRY_POP_UP_ARRAY",
+  "widgetId": 58,
+  "curValue": "1 1 123 ABC 2 2 456 DEF 3 3 789 LOVE"
+},
+{
+  "layerId": 0,
+  "commdType": "A661_CMD_SET_PARAMETER",
+  "ID": "A661_STYLE_SET",
+  "widgetId": 154,
+  "curValue": "1"
+},
+{
+  "layerId": 0,
+   "commdType": "A661_CMD_SET_PARAMETER",
+   "ID": "A661_VALUE",
+   "widgetId": 58,
+   "curValue": "-188499865"
+ },
+ {
+  "layerId": 0,
+  "commdType": "A661_CMD_UA_REQUEST",
+  "ID": "A661_REQ_FOCUS_ON_WIDGET",
+  "widgetId": 5,
+  "curValue": "90"
+}
+] 
